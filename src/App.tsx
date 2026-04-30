@@ -343,7 +343,7 @@ export default function App() {
       const base64Data = (imageData || await resizeImage(image)).split(',')[1];
       
       const response = await ai.models.generateContent({
-        model: "gemini-3.1-flash-lite-preview",
+        model: "gemini-2.0-flash",
         contents: [
           {
             parts: [
@@ -412,7 +412,7 @@ export default function App() {
       const base64Data = resizedImage.split(',')[1];
       
       const responseStream = await ai.models.generateContentStream({
-        model: "gemini-3.1-flash-lite-preview",
+        model: "gemini-2.0-flash",
         contents: [
           {
             parts: [
@@ -487,7 +487,7 @@ export default function App() {
       const base64Data = (await resizeImage(image)).split(',')[1];
       
       const response = await ai.models.generateContent({
-        model: "gemini-3.1-flash-lite-preview",
+        model: "gemini-2.0-flash",
         contents: [
           {
             parts: [
